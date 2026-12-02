@@ -5,6 +5,8 @@ require("mason").setup()
 vim.g.mapleader = " "
 vim.g.maplocalleader = "\\"
 
+vim.g.netrw_dirhistmax = 0
+
 vim.opt.number = true
 vim.opt.ignorecase = true
 vim.opt.smartcase = true
