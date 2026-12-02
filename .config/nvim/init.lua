@@ -10,6 +10,7 @@ vim.g.netrw_dirhistmax = 0
 vim.opt.number = true
 vim.opt.ignorecase = true
 vim.opt.smartcase = true
+vim.opt.undofile = true
 
 vim.keymap.set("n", "<leader>r", "ciw<C-r>0", opt)
 
