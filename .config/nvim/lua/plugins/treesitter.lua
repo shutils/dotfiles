@@ -2,7 +2,7 @@ return {
   {
     "nvim-treesitter/nvim-treesitter",
     -- The legacy branch installs pre-generated parsers without tree-sitter-cli.
-    branch = "master",
+    branch = "main",
     build = ":TSUpdate",
     ft = { "markdown" },
     opts = {
