@@ -66,16 +66,12 @@ keybinds clear-defaults=true {
             }
             SwitchToMode "locked"
         }
-        bind "Ctrl t" {
-            Run "zsh" {
+        bind "Ctrl g" {
+            Run "bash" "/home/shutils/.config/zellij/scripts/floating_terminal.sh" {
                 floating true
-                move_to_focused_tab true
                 close_on_exit true
-                pinned true
-                width "30%"
-                height "30%"
-                x "70%"
-                y "0%"
+                width "1%"
+                height "1%"
             }
             SwitchToMode "locked"
         }
@@ -144,6 +140,7 @@ keybinds clear-defaults=true {
         bind "Ctrl t" {
             SwitchToMode "normal"
         }
+	bind "Ctrl i" { Write 9; }
     }
     pane {
         bind "left" {
@@ -578,11 +575,11 @@ keybinds clear-defaults=true {
             SwitchToMode "locked"
         }
     }
-    shared_except "locked" "entersearch" "renametab" "renamepane" "prompt" "tmux" {
-        bind "Ctrl t" {
-            SwitchToMode "locked"
-        }
-    }
+    // shared_except "locked" "entersearch" "renametab" "renamepane" "prompt" "tmux" {
+    //     bind "Ctrl t" {
+    //         SwitchToMode "locked"
+    //     }
+    // }
     shared_except "locked" "entersearch" "renametab" "renamepane" {
         bind "esc" {
             SwitchToMode "locked"
