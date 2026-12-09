@@ -1,12 +1,11 @@
 return {
   {
     "nvim-treesitter/nvim-treesitter",
-    -- The legacy branch installs pre-generated parsers without tree-sitter-cli.
     branch = "main",
+    lazy = false,
     build = ":TSUpdate",
-    ft = { "markdown" },
-    opts = {
-      ensure_installed = {
+    config = function()
+      require("nvim-treesitter").install({
         "markdown",
         "markdown_inline",
         "bash",
@@ -20,11 +19,13 @@ return {
         "tsx",
         "typescript",
         "yaml",
-      },
-      highlight = { enable = true },
-    },
-    config = function(_, opts)
-      require("nvim-treesitter.configs").setup(opts)
+      })
+
+      vim.api.nvim_create_autocmd("FileType", {
+        callback = function()
+          pcall(vim.treesitter.start)
+        end,
+      })
     end,
   },
 }

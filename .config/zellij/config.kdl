@@ -67,7 +67,7 @@ keybinds clear-defaults=true {
             SwitchToMode "locked"
         }
         bind "Ctrl g" {
-            Run "bash" "/home/shutils/.config/zellij/scripts/floating_terminal.sh" {
+            Run "sh" "-c" "\"$HOME\"/.config/zellij/scripts/floating_terminal.sh" {
                 floating true
                 close_on_exit true
                 width "1%"
